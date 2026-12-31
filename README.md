@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# m5stickc-plus-games
+
+Collection of 7 single-file joystick mini-games for **M5StickC Plus + Hat Mini JoyC**.
+
+- **Hardware / Platform**: M5StickC Plus + Hat Mini JoyC
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # M5StickC Plus 小游戏合集
 
 给 **M5StickC Plus + Hat Mini JoyC 摇杆**（也就是 StackChan 官方遥控器的组合）写的 7 个单文件小游戏。每个游戏都是独立的 Arduino sketch（`<名字>/<名字>.ino`），直接打开就能编译烧录。
